@@ -115,7 +115,6 @@ A few of the packs will say "this pack is broken…", select "yes" and it will l
 _Please ensure that your game matches the screenshots, resource packs must be loaded in order to avoid conflicts._
 <img width="1600" height="893" alt="download" src="https://github.com/user-attachments/assets/e16ef02d-aed7-49ac-8146-e254d1106875" />
 <img width="1600" height="895" alt="download" src="https://github.com/user-attachments/assets/5e3780ad-a109-4f47-b212-450a0789570c" />
-**IMAGE 2 HERE**
 ## Closing Statements
 I do not own, nor am I a part of the creation of any of the mods/assets. 
 
