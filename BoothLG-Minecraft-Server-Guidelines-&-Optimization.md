@@ -78,6 +78,7 @@ Navigate to your `Downloads` folder, or wherever you downloaded the above files,
 Then type `%appdata%` into the file explorer address bar. Navigate to `.minecraft` then to `mods` and "paste" all of the shader files into this location.
 #### Shader Pack
 6. [https://modrinth.com/shader/mellow](https://modrinth.com/shader/mellow) ~ a versatile shader with multiple profiles for performance AND aesthetics
+	- __Use the Iris version__
 	- There are a lot of options available to mess with here, take your time, and if you need some suggestions feel free to ask me on stream ([https://twitch.tv/booth403](https://twitch.tv/booth403))
 ##### Installing Shader Pack
 Navigate to your `Downloads` folder, or wherever you downloaded the above files, select them all and then right click and "copy" the files.  
