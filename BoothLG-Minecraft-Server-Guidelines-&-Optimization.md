@@ -34,7 +34,7 @@ You MUST finish the optimization section in order to receive the benefits of thi
 I do suggest that you take the time to look at the resources though, as they enhance the vanilla experience rather than trying to replace it.
 
 **All links direct to Modrinth**
-### Optimization & QoL
+### Optimization & Quality of Life (QoL)
 For each of the following mods, select "download", then be sure to select the current version (1.21.11 as of writing) of Minecraft and the "Fabric" platform (some mods are Fabric specific and don't require you to select the mod platform).
 1. [AlinLib](https://modrinth.com/mod/alinlib) ~ dependency
 2. [AlinPerspective](https://modrinth.com/mod/alinperspective) ~ Camera QoL (press "F4" to enter third person mode with an unlocked camera
