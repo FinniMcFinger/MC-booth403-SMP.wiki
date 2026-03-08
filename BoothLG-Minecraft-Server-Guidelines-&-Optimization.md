@@ -36,29 +36,29 @@ I do suggest that you take the time to look at the resources though, as they enh
 **All links direct to Modrinth**
 ### Optimization & QoL
 For each of the following mods, select "download", then be sure to select the current version (1.21.11 as of writing) of Minecraft and the "Fabric" platform (some mods are Fabric specific and don't require you to select the mod platform).
-1. [https://modrinth.com/mod/alinlib](https://modrinth.com/mod/alinlib) ~ dependency
-2. [https://modrinth.com/mod/alinperspective](https://modrinth.com/mod/alinperspective) ~ Camera QoL (press "F4" to enter third person mode with an unlocked camera
-3. [https://modrinth.com/mod/badoptimizations](https://modrinth.com/mod/badoptimizations) ~ massive performance gains
-4. [https://modrinth.com/mod/balm](https://modrinth.com/mod/balm) ~ dependency
-5. [https://modrinth.com/mod/client-tweaks](https://modrinth.com/mod/client-tweaks) ~ QoL
-6. [https://modrinth.com/mod/cloth-config](https://modrinth.com/mod/cloth-config) ~ dependency
-7. [https://modrinth.com/mod/cubes-without-borders](https://modrinth.com/mod/cubes-without-borders) ~ borderless windowed mode
-8. [https://modrinth.com/mod/fabric-api](https://modrinth.com/mod/fabric-api) ~ dependency
-9. [https://modrinth.com/mod/fabric-language-kotlin](https://modrinth.com/mod/fabric-language-kotlin) ~ dependency
-10. [https://modrinth.com/mod/facebar](https://modrinth.com/mod/facebar) ~ adds player heads to the player locator bar
-11. [https://modrinth.com/mod/ferrite-core](https://modrinth.com/mod/ferrite-core) ~ memory optimization
-12. [https://modrinth.com/mod/immediatelyfast](https://modrinth.com/mod/immediatelyfast) ~ rendering optimization
-13. [https://modrinth.com/mod/libjf](https://modrinth.com/mod/libjf) ~ dependency
-14. [https://modrinth.com/mod/lithium](https://modrinth.com/mod/lithium) ~ more performance gains
-15. [https://modrinth.com/mod/modmenu](https://modrinth.com/mod/modmenu) ~ QoL Menu
-16. [https://modrinth.com/mod/moreculling](https://modrinth.com/mod/moreculling) ~ more rendering optimization
-17. [https://modrinth.com/mod/reeses-sodium-options](https://modrinth.com/mod/reeses-sodium-options) ~ QoL
-18. [https://modrinth.com/mod/scalablelux](https://modrinth.com/mod/scalablelux) ~ light update optimization
-19. [https://modrinth.com/mod/sodium](https://modrinth.com/mod/sodium) ~ massive performance gains
-20. [https://modrinth.com/mod/sodium-extra](https://modrinth.com/mod/sodium-extra) ~ optimization+
-21. [https://modrinth.com/mod/voxy](https://modrinth.com/mod/voxy) ~ render distance increase and optimization
+1. [AlinLib](https://modrinth.com/mod/alinlib) ~ dependency
+2. [AlinPerspective](https://modrinth.com/mod/alinperspective) ~ Camera QoL (press "F4" to enter third person mode with an unlocked camera
+3. [BadOptimizations](https://modrinth.com/mod/badoptimizations) ~ massive performance gains
+4. [Balm](https://modrinth.com/mod/balm) ~ dependency
+5. [Client Tweaks](https://modrinth.com/mod/client-tweaks) ~ QoL
+6. [Cloth Config](https://modrinth.com/mod/cloth-config) ~ dependency
+7. [Cubes Without Borders](https://modrinth.com/mod/cubes-without-borders) ~ borderless windowed mode
+8. [Fabric API](https://modrinth.com/mod/fabric-api) ~ dependency
+9. [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) ~ dependency
+10. [facebar](https://modrinth.com/mod/facebar) ~ adds player heads to the player locator bar
+11. [FerriteCore](https://modrinth.com/mod/ferrite-core) ~ memory optimization
+12. [ImmediatelyFast](https://modrinth.com/mod/immediatelyfast) ~ rendering optimization
+13. [LibJF](https://modrinth.com/mod/libjf) ~ dependency
+14. [Lithium](https://modrinth.com/mod/lithium) ~ more performance gains
+15. [Mod Menu](https://modrinth.com/mod/modmenu) ~ QoL Menu
+16. [More Culling](https://modrinth.com/mod/moreculling) ~ more rendering optimization
+17. [Reese's Sodium Options](https://modrinth.com/mod/reeses-sodium-options) ~ QoL
+18. [ScalableLux](https://modrinth.com/mod/scalablelux) ~ light update optimization
+19. [Sodium](https://modrinth.com/mod/sodium) ~ massive performance gains
+20. [Sodium Extra](https://modrinth.com/mod/sodium-extra) ~ optimization+
+21. [voxy](https://modrinth.com/mod/voxy) ~ render distance increase and optimization
 	- In the settings you can adjust the render distance in chunks, for me 256 is stable with shaders and textures included, my game crashes at 512 with the same settings. If your game crashes, restart and bring the render distance down
-22. [https://modrinth.com/plugin/simple-voice-chat](https://modrinth.com/plugin/simple-voice-chat) ~ SERVER SPECIFIC
+22. [Simple Voice Chat](https://modrinth.com/plugin/simple-voice-chat) ~ SERVER SPECIFIC
 	- proximity voice chat for the server
 	- Even if you don't have a mic, I would suggest this mod if you're on the server as we generally speak in game rather than in a discord lobby
 #### Installation
