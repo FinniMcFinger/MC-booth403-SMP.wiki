@@ -67,17 +67,17 @@ Navigate to your `Downloads` folder, or wherever you downloaded the above files,
 Then type `%appdata%` into the file explorer address bar. Navigate to `.minecraft` then to `mods` and "paste" all of the mod files into this location.
 ### Shader Support
 #### Shader Mods
-1. [https://modrinth.com/mod/bettergrassify](https://modrinth.com/mod/bettergrassify) ~ better grass and snow
-2. [https://modrinth.com/mod/continuity](https://modrinth.com/mod/continuity) ~ connected textures and some glass culling
-3. [https://modrinth.com/mod/entity-model-features](https://modrinth.com/mod/entity-model-features) ~ custom entity models
-4. [https://modrinth.com/mod/entitytexturefeatures](https://modrinth.com/mod/entitytexturefeatures) ~ custom entity textures
-5. [https://modrinth.com/mod/iris](https://modrinth.com/mod/iris) ~ shader support
+1. [BetterGrassify](https://modrinth.com/mod/bettergrassify) ~ better grass and snow
+2. [Continuity](https://modrinth.com/mod/continuity) ~ connected textures and some glass culling
+3. [Entity Model Features](https://modrinth.com/mod/entity-model-features) ~ custom entity models
+4. [Entity Texture Features](https://modrinth.com/mod/entitytexturefeatures) ~ custom entity textures
+5. [Iris Shaders](https://modrinth.com/mod/iris) ~ shader support
 ##### Installing Shader Mods
 Navigate to your `Downloads` folder, or wherever you downloaded the above files, select them all and then right click and "copy" the files.  
   
 Then type `%appdata%` into the file explorer address bar. Navigate to `.minecraft` then to `mods` and "paste" all of the shader files into this location.
 #### Shader Pack
-6. [https://modrinth.com/shader/mellow](https://modrinth.com/shader/mellow) ~ a versatile shader with multiple profiles for performance AND aesthetics
+6. [Mellow](https://modrinth.com/shader/mellow) ~ a versatile shader with multiple profiles for performance AND aesthetics
 	- __Use the Iris version__
 	- There are a lot of options available to mess with here, take your time, and if you need some suggestions feel free to ask me on stream ([https://twitch.tv/booth403](https://twitch.tv/booth403))
 ##### Installing Shader Pack
@@ -88,22 +88,22 @@ Then type `%appdata%` into the file explorer address bar. Navigate to `.minecraf
 To load your shaders in game you need to launch Minecraft and navigate to "options", then "video settings", then "shader packs" on the left hand side. Select "Mellow Shader" and then "apply"
 ### Resources & Textures
 #### Resource Mods
-1. [https://modrinth.com/mod/optigui](https://modrinth.com/mod/optigui) ~ custom GUI effects
+1. [https://modrinth.com/mod/OptiGUI](https://modrinth.com/mod/optigui) ~ custom GUI effects
 ##### Resource Mod Installation
 Navigate to your "Downloads" folder, or wherever you downloaded the above file, select it and then right click and "copy" the file.  
   
 Then type `%appdata%` into the file explorer address bar. Navigate to `.minecraft` then to `mods` and "paste" the file to this location.
 #### Resource Packs
 A couple of the following packs are considered out of date, just choose the most recent version.
-1. [https://modrinth.com/resourcepack/vanilla-exp](https://modrinth.com/resourcepack/vanilla-exp) 
-2. [https://modrinth.com/resourcepack/3d-furnaces](https://modrinth.com/resourcepack/3d-furnaces)
-3. [https://modrinth.com/resourcepack/3d-workbenches](https://modrinth.com/resourcepack/3d-workbenches)
-4. [https://modrinth.com/resourcepack/actually-3d-ladders](https://modrinth.com/resourcepack/actually-3d-ladders)
-5. [https://modrinth.com/resourcepack/dark-gui-exp](https://modrinth.com/resourcepack/dark-gui-exp)
-6. [https://modrinth.com/resourcepack/fresh-animations?version=1.21.11](https://modrinth.com/resourcepack/fresh-animations?version=1.21.11)
-7. [https://modrinth.com/resourcepack/fresh-animations-extensions](https://modrinth.com/resourcepack/fresh-animations-extensions)
-8. [https://modrinth.com/resourcepack/recolourful-containers-gui-hud-dark](https://modrinth.com/resourcepack/recolourful-containers-gui-hud-dark)
-9. [https://modrinth.com/resourcepack/theones-eating-animation-pack](https://modrinth.com/resourcepack/theones-eating-animation-pack)
+1. [Vanilla Experience](https://modrinth.com/resourcepack/vanilla-exp) 
+2. [Actually 3D Furnaces](https://modrinth.com/resourcepack/3d-furnaces)
+3. [Actually 3D Workbenches](https://modrinth.com/resourcepack/3d-workbenches)
+4. [Actually 3D Ladders](https://modrinth.com/resourcepack/actually-3d-ladders)
+5. [Dark GUI Experience+](https://modrinth.com/resourcepack/dark-gui-exp)
+6. [Fresh Animations](https://modrinth.com/resourcepack/fresh-animations?version=1.21.11)
+7. [Fresh Animations: Extensions](https://modrinth.com/resourcepack/fresh-animations-extensions)
+8. [Recolourful Containers GUI + HUD (DARK)](https://modrinth.com/resourcepack/recolourful-containers-gui-hud-dark)
+9. [Theone's Eating Animation Pack](https://modrinth.com/resourcepack/theones-eating-animation-pack)
 ##### Installing Resource Packs
 Navigate to your "Downloads" folder, or wherever you downloaded the above files, select them all and then right click and "copy" the files.  
   
