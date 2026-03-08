@@ -88,7 +88,7 @@ Then type `%appdata%` into the file explorer address bar. Navigate to `.minecraf
 To load your shaders in game you need to launch Minecraft and navigate to "options", then "video settings", then "shader packs" on the left hand side. Select "Mellow Shader" and then "apply"
 ### Resources & Textures
 #### Resource Mods
-1. [https://modrinth.com/mod/OptiGUI](https://modrinth.com/mod/optigui) ~ custom GUI effects
+1. [OptiGUI](https://modrinth.com/mod/optigui) ~ custom GUI effects
 ##### Resource Mod Installation
 Navigate to your "Downloads" folder, or wherever you downloaded the above file, select it and then right click and "copy" the file.  
   
