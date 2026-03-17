@@ -36,7 +36,7 @@ You MUST finish the optimization section in order to receive the benefits of thi
 I do suggest that you take the time to look at the resources though, as they enhance the vanilla experience rather than trying to replace it.
 
 **All links direct to Modrinth**
-### Required
+### REQUIRED MODS (MUST DO!!!)
 1. [ClientID](https://modrinth.com/plugin/client-id?version=1.21.11&loader=fabric) ~ This is required because it limits the use of cheating mods. The whitelist and blacklist are controlled by Booth, so direct any questions to him.
 #### Installation
 Navigate to your `Downloads` folder, or wherever you downloaded the above files, select them all and then right click and "copy" the files.  
