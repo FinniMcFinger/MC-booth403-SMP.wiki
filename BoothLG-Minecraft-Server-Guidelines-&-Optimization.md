@@ -38,6 +38,10 @@ I do suggest that you take the time to look at the resources though, as they enh
 **All links direct to Modrinth**
 ### Required
 1. [ClientID](https://modrinth.com/plugin/client-id?version=1.21.11&loader=fabric) ~ This is required because it limits the use of cheating mods. The whitelist and blacklist are controlled by Booth, so direct any questions to him.
+#### Installation
+Navigate to your `Downloads` folder, or wherever you downloaded the above files, select them all and then right click and "copy" the files.  
+  
+Then type `%appdata%` into the file explorer address bar. Navigate to `.minecraft` then to `mods` and "paste" all of the mod files into this location.
 ### Optimization & Quality of Life (QoL)
 For each of the following mods, select "download", then be sure to select the current version (1.21.11 as of writing) of Minecraft and the "Fabric" platform (some mods are Fabric specific and don't require you to select the mod platform).
 1. [AlinLib](https://modrinth.com/mod/alinlib) ~ dependency
