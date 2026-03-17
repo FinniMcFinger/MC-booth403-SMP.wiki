@@ -27,13 +27,17 @@ You CAN use this installation for other Vanilla servers and SSP playthroughs, bu
 	- This guide is assuming a minimum of 16GB of system memory, if you have 8GB total system memory then you'll want to allocate "4" instead of "8". 
 	- You can allocate up to half of the available system memory, but anything over 8GB has been known to cause issues on some systems.
 ## Mods
-_Note: From this point forward, the guide is divided into segments: Optimization & QoL, Shader Support, Resources & Textures._
+_Note: From this point forward, the guide is divided into segments: Required Mods, Optimization & QoL, Shader Support, Resources & Textures._
+
+The required section will enumerate all mods that are required to be run in order to access the server. If you are unable to join the game, it is likely that you are missing something here.
 
 You MUST finish the optimization section in order to receive the benefits of this guide, but you can skip the others if you don't want shader support or if you have your own preferred textures.  
   
 I do suggest that you take the time to look at the resources though, as they enhance the vanilla experience rather than trying to replace it.
 
 **All links direct to Modrinth**
+### Required
+1. [ClientID](https://modrinth.com/plugin/client-id?version=1.21.11&loader=fabric) ~ This is required because it limits the use of cheating mods. The whitelist and blacklist are controlled by Booth, so direct any questions to him.
 ### Optimization & Quality of Life (QoL)
 For each of the following mods, select "download", then be sure to select the current version (1.21.11 as of writing) of Minecraft and the "Fabric" platform (some mods are Fabric specific and don't require you to select the mod platform).
 1. [AlinLib](https://modrinth.com/mod/alinlib) ~ dependency
